@@ -15,12 +15,12 @@ Original: -0.24809061
 Wealth tax: -0.37151750
 Capital income tax: -0.33675978
 
-Consumption-equivalent (pmv weights), Δ (e.g., 0.07 = +7%):
+Consumption-equivalent (pmv weights), Δ (positive values favor the second policy listed):
 WT vs CIT: 0.00219892
 WT vs Original: 0.00783042
 CIT vs Original: 0.00561915
 
-Per-type consumption-equivalent WT vs CIT, Δ by return type (low→high):
+Per-type consumption-equivalent WT vs CIT, Δ by return type (low→high; positive values favor CIT):
 [0.00266809, 0.00342298, 0.00328943, 0.00316927, 0.00307927, 0.00303824, -0.0032573]
 
 Per-type returns by return type (low→high):

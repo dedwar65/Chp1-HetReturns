@@ -427,12 +427,12 @@ if not LifeCycle:
     _wl.append(f"Wealth tax: {W_wt_pmv:.8f}\n")
     _wl.append(f"Capital income tax: {W_cit_pmv:.8f}\n\n")
 
-    _wl.append("Consumption-equivalent (pmv weights), Δ (e.g., 0.07 = +7%):\n")
+    _wl.append("Consumption-equivalent (pmv weights), Δ (positive values favor the second policy listed):\n")
     _wl.append(f"WT vs CIT: {CE_WT_vs_CIT_pmv:.8f}\n")
     _wl.append(f"WT vs Original: {CE_WT_vs_ORG_pmv:.8f}\n")
     _wl.append(f"CIT vs Original: {CE_CIT_vs_ORG_pmv:.8f}\n\n")
 
-    _wl.append("Per-type consumption-equivalent WT vs CIT, Δ by return type (low→high):\n")
+    _wl.append("Per-type consumption-equivalent WT vs CIT, Δ by return type (low→high; positive values favor CIT):\n")
     _wl.append(f"{[float(x) for x in np.round(CE_per_type_WT_vs_CIT, 8)]}\n")
 
     _wl.append("\nPer-type returns by return type (low→high):\n")
@@ -573,13 +573,13 @@ if LifeCycle:
         _wl_lc.append(f"Wealth tax: {W_wt_counts_lc:.8f}\n")
         _wl_lc.append(f"Capital income tax: {W_cit_counts_lc:.8f}\n")
 
-        _wl_lc.append("\n[Life-Cycle] Aggregate CE (pmv), Δ:\n")
+        _wl_lc.append("\n[Life-Cycle] Aggregate CE (pmv), Δ (positive values favor the second policy listed):\n")
         _wl_lc.append(f"WT vs CIT: {CE_WT_vs_CIT_pmv_lc:.8f}\n")
         _wl_lc.append(f"WT vs Original: {CE_WT_vs_ORG_pmv_lc:.8f}\n")
         _wl_lc.append(f"CIT vs Original: {CE_CIT_vs_ORG_pmv_lc:.8f}\n")
 
         # Append per-education per-type CE list (WT vs CIT)
-        _wl_lc.append("\n[Life-Cycle] Per-education per-type CE (WT vs CIT), Δ by return type (low→high):\n")
+        _wl_lc.append("\n[Life-Cycle] Per-education per-type CE (WT vs CIT), Δ by return type (low→high; positive values favor CIT):\n")
         for lab in edu_labels:
             _wl_lc.append(f"{lab}: {[float(x) for x in np.round(CE_by_edu[lab], 8)]}\n")
 

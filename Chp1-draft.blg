@@ -20,10 +20,6 @@ Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated field_info (elt_size=4) to 11580 items from 5000.
 Database file #1: Chp1-draft-blx.bib
 Database file #2: Chp1.bib
-Repeated entry---line 1759 of file Chp1.bib
- : @article{Guler2022
- :                   ,
-I'm skipping whatever remains of this entry
 Biblatex version: 3.21
 Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
@@ -68,4 +64,3 @@ warning$ -- 0
 while$ -- 5348
 width$ -- 0
 write$ -- 2034
-(There was 1 error message)

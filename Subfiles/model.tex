@@ -33,7 +33,7 @@ where $l$ is the time worked per agent and the parameter $\theta$ captures the w
 
 $$ \max \mathbb{E}_t \sum_{n=0}^{\infty}(\cancel{D}\beta)^{n} u(c_{t+n}). $$
 
-\par Note that this setting follows a perpetual youth model of buffer stock savings, similar to the seminal work of \cite{ks1998}. To solve this problem, I use the Bellman equation, which means that the sequence of consumption functions $\{c_{t+n}\}^{\infty}_{n=0}$ associated with a household's optimal choice over a lifetime must satisfy\footnote{Here, each of the relevant variables is normalized by the level of permanent income ($c_t = \frac{C_t}{p_t}$, and so on), following the standard state-space reduction of the problem for numerical tractibility.} 
+\par Note that this setting follows a perpetual youth model of buffer stock savings, similar to the seminal work of \cite{ks1998}. To solve this problem, I use the Bellman equation, which means that the sequence of consumption functions $\{c_{t+n}\}^{\infty}_{n=0}$ associated with a household's optimal choice over a lifetime must satisfy\footnote{Here, each of the relevant variables is normalized by the level of permanent income ($c_t = \frac{C_t}{p_t}$, and so on), following the standard state-space reduction of the problem for numerical tractability.} 
 
 \begin{eqnarray*}
   v(m_t) &=& \max_{c_t} u(c_t(m_t)) + \beta \cancel{D} \mathbb{E}_{t}[\psi_{t+1}^{1-\rho}v(m_{t+1})] \\

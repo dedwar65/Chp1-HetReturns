@@ -26,12 +26,12 @@ Original: -0.03211672
 Wealth tax: -0.11164775
 Capital income tax: -0.07133958
 
-[Life-Cycle] Aggregate CE (pmv), Δ:
+[Life-Cycle] Aggregate CE (pmv), Δ (positive values favor the second policy listed):
 WT vs CIT: 0.00183535
 WT vs Original: 0.00362453
 CIT vs Original: 0.00178590
 
-[Life-Cycle] Per-education per-type CE (WT vs CIT), Δ by return type (low→high):
+[Life-Cycle] Per-education per-type CE (WT vs CIT), Δ by return type (low→high; positive values favor CIT):
 NoHS: [0.00131541, 0.00176202, 0.0022472, 0.00274617, 0.00334729, 0.00291513, -0.00113987]
 HS: [0.00131125, 0.00177037, 0.00229048, 0.00283377, 0.00332261, 0.00250414, -0.0009815]
 College: [0.001309, 0.00177061, 0.00227515, 0.00275829, 0.00311227, 0.00218442, -0.00096271]

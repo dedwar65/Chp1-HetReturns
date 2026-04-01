@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.7.16)  13 JAN 2026 15:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.7.16)  1 APR 2026 13:43
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1050,9 +1050,9 @@ Overfull \hbox (100.7987pt too wide) in paragraph at lines 9--31
  [] 
  []
 
-)
 
-[16] (./Tables/unif_LC_per_type_welfare.tex
+
+[16]) (./Tables/unif_LC_per_type_welfare.tex
 Overfull \hbox (144.45766pt too wide) in paragraph at lines 8--40
  [] 
  []
@@ -1081,9 +1081,9 @@ Overfull \hbox (8.77838pt too wide) in paragraph at lines 81--82
 -percentage-point change
  []
 
-)
 
-[21]
+
+[21])
 
 [22] (./Subfiles/lognormal_ret.tex
 
@@ -1138,7 +1138,12 @@ Package pdftex.def Info: Tables/Sim_Lorenz_by_age_Lognorm_LCrrDistNetWorth_2004
 (./Subfiles/../Tables/lognormtaxresultsLC.tex)
 
 [24 <./Tables/Lognorm_PY_LC_MPC_by_WealthDecile_compare.png>]
-(./Tables/lognorm_tax_welfare.tex)
+(./Tables/lognorm_tax_welfare.tex
+Underfull \hbox (badness 1253) in paragraph at lines 17--18
+[]\T1/cmr/m/n/8 Notes: En-tries are consumption-equivalent (CE) wel-fare
+ []
+
+)
 
 [25 <./Tables/Sim_Lorenz_by_age_Lognorm_LCrrDistNetWorth_2004.png>]
 (./Tables/Lognorm_PY_per_type_welfare.tex
@@ -1151,14 +1156,14 @@ Overfull \hbox (144.45766pt too wide) in paragraph at lines 8--41
  [] 
  []
 
-) (./Tables/lognorm_elasticities.tex
+)
+
+[26] (./Tables/lognorm_elasticities.tex
 Overfull \hbox (26.31046pt too wide) in paragraph at lines 5--20
  [][] 
  []
 
 )) (./Subfiles/conclusion.tex
-
-[26]
 
 [27])
 Overfull \hbox (9.06667pt too wide) in paragraph at lines 59--59
@@ -1201,6 +1206,8 @@ Overfull \hbox (41.65488pt too wide) in paragraph at lines 59--59
 
 [31]
 
+[32]
+
 Package caption Warning: Unused \captionsetup[sub] on input line 47.
 See the caption package documentation for explanation.
 
@@ -1210,19 +1217,19 @@ LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-07-11>
  ***********
 Package rerunfilecheck Info: File `Chp1-draft.out' has not changed.
-(rerunfilecheck)             Checksum: 389FECAF32BD2B10BD2B34513D5C10DA;8179.
+(rerunfilecheck)             Checksum: 89BAAEE045E2DFD41BD117863A46A7B7;8189.
 Package logreq Info: Writing requests to 'Chp1-draft.run.xml'.
 \openout1 = `Chp1-draft.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 25560 strings out of 467816
- 472844 string characters out of 5432252
- 1333621 words of memory out of 5000000
+ 25561 strings out of 467816
+ 472851 string characters out of 5432252
+ 1333427 words of memory out of 5000000
  53583 multiletter control sequences out of 15000+600000
  648618 words of font info for 92 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 80i,21n,82p,1907b,1646s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 80i,21n,82p,1907b,1647s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb
 ></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb>
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></
@@ -1254,10 +1261,10 @@ t/fonts/type1/public/cm-super/sfrm1200.pfb></usr/local/texlive/2024/texmf-dist/
 fonts/type1/public/cm-super/sfrm1728.pfb></usr/local/texlive/2024/texmf-dist/fo
 nts/type1/public/cm-super/sfti1000.pfb></usr/local/texlive/2024/texmf-dist/font
 s/type1/public/cm-super/sftt1000.pfb>
-Output written on Chp1-draft.pdf (32 pages, 1833533 bytes).
+Output written on Chp1-draft.pdf (33 pages, 1836045 bytes).
 PDF statistics:
- 798 PDF objects out of 1000 (max. 8388607)
- 667 compressed objects within 7 object streams
- 161 named destinations out of 1000 (max. 500000)
+ 803 PDF objects out of 1000 (max. 8388607)
+ 671 compressed objects within 7 object streams
+ 162 named destinations out of 1000 (max. 500000)
  338 words of extra memory for PDF output out of 10000 (max. 10000000)
 

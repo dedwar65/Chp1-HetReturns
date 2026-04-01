@@ -15,35 +15,26 @@ Analysis of welfare effects of different tax schemes (wealth tax vs. capital inc
 - **Life-Cycle (LC) Model**: Extended to 21 types (3 education × 7 return types)
 - **CRRA=1 Issues**: Resolved with small nudge (1.01) in `vNvrsP` calculation when `vFuncBool=True`
 
-## Critical Issue: Non-Monotonic Welfare Results
+## Sign Convention
 
-### The Problem
-From Lognormal PY results:
+The current welfare comparison uses the convention
+
 ```
-Per-type consumption-equivalent WT vs CIT, Δ by return type (low→high):
-[-0.45381652, 0.02263904, 0.01854466, 0.19803414, -0.0004765, 0.00423176, -0.00376901]
-
-Per-type returns (baseline, WT, CIT) by return type (low→high):
-Baseline R: [0.978111409220195, 1.0020523151917913, 1.0155931780043574, 1.0273019916222637, 1.039147389862228, 1.0531979732510361, 1.079155194992074]
-Wealth tax R: [0.9747043152411433, 0.9986452212127396, 1.0121860840253059, 1.023894897643212, 1.0357402958831765, 1.0497908792719846, 1.0757481010130223]
-Capital income tax R: [0.978111409220195, 1.001947447198333, 1.0147964069745006, 1.025906930527217, 1.037147059581382, 1.0504796945318626, 1.0751105694375693]
+CE = exp((W_B - W_A)/S) - 1
 ```
 
-### The Inconsistency
-**Type 5 (R=1.039):**
-- Post-tax returns: R_CIT > R_WT (1.0371 > 1.0357)
-- CE preference: Prefers Wealth Tax (CE = -0.0004765)
-- **This is economically impossible!**
+where policy `A` is the left-hand policy in the label and policy `B` is the right-hand policy. Therefore:
 
-**Type 6 (R=1.053):**
-- Post-tax returns: R_CIT > R_WT (1.0505 > 1.0498)
-- CE preference: Prefers Capital Income Tax (CE = 0.00423176)
-- **This is consistent**
+- `WT vs CIT > 0` means the capital income tax is preferred to the wealth tax
+- `WT vs CIT < 0` means the wealth tax is preferred to the capital income tax
+- `WT vs Original > 0` means the original no-tax benchmark is preferred to the wealth tax
+- `CIT vs Original > 0` means the original no-tax benchmark is preferred to the capital income tax
 
-**Type 7 (R=1.079):**
-- Post-tax returns: R_WT > R_CIT (1.0757 > 1.0751)
-- CE preference: Prefers Wealth Tax (CE = -0.00376901)
-- **This is consistent**
+Under the current saved results, the qualitative pattern is economically consistent:
+
+- in both the PY and LC specifications, the lower six return types prefer the capital income tax
+- only the highest return type prefers the wealth tax
+- within the LC model, this same pattern holds within each education group
 
 ## Mathematical Foundation
 
@@ -71,13 +62,14 @@ EV = E[V(m_0)]
 Where `m_0 = (a_0 + y_0)/p_0` is the initial normalized cash-on-hand.
 
 ### Consumption-Equivalent Calculation
+For a comparison labeled `A vs B`,
 ```
-CE = exp((W_CIT - W_WT)/S) - 1
+CE = exp((W_B - W_A)/S) - 1
 ```
 
 Where:
-- `W_CIT` = expected value under capital income tax
-- `W_WT` = expected value under wealth tax
+- `W_A` = expected value under the left-hand policy
+- `W_B` = expected value under the right-hand policy
 - `S` = sum of discounted survival probabilities
 
 ## Tax Implementation
@@ -117,11 +109,11 @@ The relative preferences don't change because both tax rates scale by the same f
 
 ## Next Steps
 
-1. **Debug the expected value computation** in HARK
-2. **Verify tax application** to value functions
-3. **Check numerical precision** in CE calculations
-4. **Resolve the non-monotonic pattern** before presenting results
-5. **Test with 5% revenue target** once debugging is complete
+1. **Keep the sign convention explicit** in tables and text whenever CE comparisons are reported
+2. **Verify tax application** to value functions after any future model changes
+3. **Check numerical precision** in CE calculations when recalibrating
+4. **Regenerate results files and tables** after changes to avoid stale interpretations
+5. **Test with 5% revenue target** if a larger-policy experiment is needed
 
 ## Files to Examine
 - `Code/utilities_taxes.py`: Newborn welfare calculation functions
@@ -130,7 +122,7 @@ The relative preferences don't change because both tax rates scale by the same f
 - The `S` (discount sum) calculation for log utility
 
 ## Economic Constraint
-For CRRA=1 (log utility) in infinite horizon: `β * Rfree < 1` is required for finite value function.
+For CRRA=1 (log utility) in infinite horizon: `β * Rfree < 1` is required for a finite value function.
 
 ## Results Files
 - `Results/Results_taxes/Lognorm_PYrrDistNetWorth_2004_welfare.txt`
