@@ -1,0 +1,40 @@
+\contentsline {chapter}{Abstract}{ii}{chapter*.1}%
+\contentsline {chapter}{Acknowledgments}{iii}{chapter*.2}%
+\contentsline {chapter}{List of Tables}{vi}{section*.4}%
+\contentsline {chapter}{List of Figures}{vii}{section*.6}%
+\contentsline {chapter}{\numberline {1}Matching Wealth Moments with Heterogeneous Returns}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Literature Review}{3}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Explaining Inequality in the Distribution of Wealth}{3}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Measurements of heterogeneous rates of return}{4}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Recent heterogeneous agent models with varying rates of return}{5}{subsection.1.2.3}%
+\contentsline {subsection}{\numberline {1.2.4}Estimates of the aggregate MPC}{6}{subsection.1.2.4}%
+\contentsline {subsection}{\numberline {1.2.5}My contributions}{7}{subsection.1.2.5}%
+\contentsline {section}{\numberline {1.3}Model}{8}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Defining the stochastic income process}{8}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Decision problem for households}{9}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}Results}{10}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}The infinite horizon setting}{11}{subsection.1.4.1}%
+\contentsline {subsubsection}{\numberline {1.4.1.1}The model with no returns heterogeneity}{11}{subsubsection.1.4.1.1}%
+\contentsline {subsubsection}{\numberline {1.4.1.2}Incorporating heterogeneous returns}{12}{subsubsection.1.4.1.2}%
+\contentsline {subsection}{\numberline {1.4.2}Incorporating life cycle dynamics into the model}{13}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Untargeted moments}{15}{subsection.1.4.3}%
+\contentsline {subsubsection}{\numberline {1.4.3.1}The marginal propensity to consume}{15}{subsubsection.1.4.3.1}%
+\contentsline {subsubsection}{\numberline {1.4.3.2}Wealth shares by age cohort}{17}{subsubsection.1.4.3.2}%
+\contentsline {section}{\numberline {1.5}Wealth versus Capital Income Tax}{18}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Effects on the wealth distribution}{19}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Welfare effects of the tax policies}{21}{subsection.1.5.2}%
+\contentsline {section}{\numberline {1.6}Extension: Mechanism for Returns Heterogeneity}{24}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Deposit rates and the sensitivity of deposit levels to changes in the market interest rate}{25}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Model of heterogeneous deposit rates}{26}{subsection.1.6.2}%
+\contentsline {subsubsection}{\numberline {1.6.2.1}Assumptions regarding the banking sector}{27}{subsubsection.1.6.2.1}%
+\contentsline {subsubsection}{\numberline {1.6.2.2}Decision problem for banks accepting deposits}{27}{subsubsection.1.6.2.2}%
+\contentsline {subsection}{\numberline {1.6.3}The implied distribution of bank heterogeneity}{28}{subsection.1.6.3}%
+\contentsline {subsubsection}{\numberline {1.6.3.1}Interpreting the implied distribution of elasticities}{29}{subsubsection.1.6.3.1}%
+\contentsline {section}{\numberline {1.7}Extension: Estimating a Lognormal Distribution of Returns}{31}{section.1.7}%
+\contentsline {subsection}{\numberline {1.7.1}Comparing the simulated wealth distributions}{31}{subsection.1.7.1}%
+\contentsline {subsection}{\numberline {1.7.2}Untargeted moments}{32}{subsection.1.7.2}%
+\contentsline {subsection}{\numberline {1.7.3}Tax implications}{33}{subsection.1.7.3}%
+\contentsline {subsection}{\numberline {1.7.4}Mechanism for bank heterogeneity}{36}{subsection.1.7.4}%
+\contentsline {section}{\numberline {1.8}Conclusion}{36}{section.1.8}%
+\contentsline {chapter}{Bibliography}{38}{chapter*.38}%

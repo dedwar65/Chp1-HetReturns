@@ -1,15 +1,12 @@
 % Requires in preamble:
-% \usepackage{booktabs, threeparttable, graphicx}
+% \usepackage{booktabs, graphicx}
 
 \begin{table}[!htbp]
 \centering
 \caption{Per-Type Consumption-Equivalent Welfare Change and Baseline Return (WT vs CIT)}
 \label{tab:ce_per_type_wt_vs_cit}
-\begin{threeparttable}
 
-\begin{minipage}{\linewidth}
-\centering
-\resizebox{\linewidth}{!}{%
+\resizebox{0.95\textwidth}{!}{%
 \begin{tabular}{lccccccc}
 \toprule
 & \textbf{Type 1} & \textbf{Type 2} & \textbf{Type 3} & \textbf{Type 4} & \textbf{Type 5} & \textbf{Type 6} & \textbf{Type 7} \\
@@ -19,13 +16,14 @@ CE $\Delta$ (WT vs CIT, \%) & 0.23\% & 0.27\% & 0.34\% & 0.32\% & 0.30\% & 0.24\
 \bottomrule
 \end{tabular}%
 } % end resizebox
-\end{minipage}
 
-\begin{tablenotes}[flushleft]
+\vspace{0.4em}
+\begin{minipage}{0.95\textwidth}
 \footnotesize
-\item Notes: CE entries are consumption-equivalent welfare changes (pmv-weighted within type),\\
-  expressed as percent. Positive values indicate that capital income taxation is preferred to wealth taxation \\
-  for that return type. Baseline $R$ are pre-tax gross returns by type (low $\rightarrow$ high).
-\end{tablenotes}
-\end{threeparttable}
+\textit{Notes:} CE entries are consumption-equivalent welfare changes
+(pmv-weighted within type), expressed as percent. Positive values indicate
+that capital income taxation is preferred to wealth taxation for that return
+type. Baseline $R$ values are pre-tax gross returns by type (low
+$\rightarrow$ high).
+\end{minipage}
 \end{table}
