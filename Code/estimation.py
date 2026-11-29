@@ -165,7 +165,7 @@ def getDistributionsFromHetParamValues(center, spread):
 
     # Use HARK's joblib-based parallelization (process-safe)
     # CRRA=1 workaround is now handled automatically in solve() method
-    multi_thread_commands(MyPopulation, ['solve()', 'initialize_sim()', 'simulate()'], num_jobs=8)
+    multi_thread_commands(MyPopulation, ['solve()', 'initialize_sim()', 'simulate()'], num_jobs=int(os.environ.get('CHP1_JOBS', 8)))
 
     if LifeCycle:
         IndWealthArray = np.concatenate([this_type.history['aLvl'].flatten() for this_type in MyPopulation])
@@ -710,7 +710,7 @@ def compute_simulated_lorenz_by_age_bins(center, spread, percentiles, bin_size=1
     '''
     updateHetParamValues(center, spread)
     # CRRA=1 workaround is now handled automatically in solve() method
-    multi_thread_commands(MyPopulation, ['solve()', 'initialize_sim()', 'simulate()'], num_jobs=8)
+    multi_thread_commands(MyPopulation, ['solve()', 'initialize_sim()', 'simulate()'], num_jobs=int(os.environ.get('CHP1_JOBS', 8)))
 
     # Define age bins based on bin_size
     if bin_size == 5:

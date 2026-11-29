@@ -1,8 +1,17 @@
 cff-version: 1.2.0
-message: "This repository contains the paper and replication of the code for my JMP."
+message: "If you use this software, please cite it as below."
+type: software
 authors:
 - family-names: "Edwards"
   given-names: "Decory"
   orcid: "https://orcid.org/0000-0003-0980-0883"
+  affiliation: "Johns Hopkins University"
 title: "Heterogeneous Returns and the Distribution of Wealth"
+version: 1.0.0
+license: MIT
 repository-code: "https://github.com/dedwar65/Chp1-HetReturns"
+keywords:
+  - heterogeneous returns
+  - wealth inequality
+  - HARK
+  - REMARK

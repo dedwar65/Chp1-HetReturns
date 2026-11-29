@@ -1,0 +1,10 @@
+# Conda environment for the REMARK tooling and Binder.
+# Exact package versions are pinned in binder/requirements.txt (the lockfile).
+name: chp1-hetreturns
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -r requirements.txt

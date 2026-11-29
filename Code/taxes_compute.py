@@ -41,6 +41,14 @@ spread=0.0683256880242527
 
 
 
+# If estimation.py has been run for the current specification, use its estimate.
+_est_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../Results', f"{tag}Results.txt")
+if os.path.exists(_est_path):
+    with open(_est_path, 'r', encoding='utf-8') as _ef:
+        _m = re.search(r"center=([0-9.eE+-]+), spread=([0-9.eE+-]+)", _ef.readline())
+    if _m:
+        center, spread = float(_m.group(1)), float(_m.group(2))
+
 print(f"Using center: {center}, spread: {spread}")
 print(f"SCF Lorenz data: {emp_lorenz}")
 

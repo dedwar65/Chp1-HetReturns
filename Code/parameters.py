@@ -25,12 +25,18 @@ MyAgentType = AltIndShockConsumerType
 script_dir = os.path.dirname(os.path.abspath(__file__))
 data_location = os.path.join(script_dir, '../Data/')
 specs_location = os.path.join(script_dir, '../Specifications/')
-SpecificationFilename = 'PYrrPointNetWorth.yaml'
+# The specification can be chosen without editing this file:
+#   CHP1_SPEC=PYrrDistNetWorth.yaml python Code/estimation.py
+SpecificationFilename = os.environ.get('CHP1_SPEC', 'PYrrPointNetWorth.yaml')
 
 with open(specs_location + SpecificationFilename, 'r') as f:
     spec_raw = f.read()
     f.close()
 yaml_params = yaml.safe_load(spec_raw)
+# Optional override of the return distribution (Uniform or Lognormal):
+#   CHP1_DSTN=Lognormal
+if os.environ.get('CHP1_DSTN'):
+    yaml_params['DstnType'] = os.environ['CHP1_DSTN']
 print('Loading a specification called ' + yaml_params['description'])
 
 #tag = yaml_params['tag']

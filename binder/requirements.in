@@ -1,0 +1,10 @@
+# Direct dependencies of the code in Code/. The fully pinned lockfile is
+# binder/requirements.txt, generated with:
+#   uv pip compile binder/requirements.in --python-version 3.10 -o binder/requirements.txt
+econ-ark==0.16.0
+numpy
+scipy
+pandas
+matplotlib
+pyyaml
+ipython
