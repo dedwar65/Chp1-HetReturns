@@ -241,7 +241,11 @@ The LaTeX tables in `Tables/*.tex` are filled from these result files.
 - Memory: each parallel worker uses about 0.7 GB. With the default of 8 workers,
   allow about 8 GB; set `CHP1_JOBS=2` on smaller machines.
 - `reproduce_min.sh`: about 2 minutes.
-- `reproduce.sh`: RUNTIME_PLACEHOLDER.
+- `reproduce.sh`: depends mainly on the number of cores, because each
+  heterogeneous-return estimation solves and simulates seven agent types at
+  every evaluation. On the 2-core test machine with `CHP1_JOBS=1`, one
+  evaluation takes about 25 seconds and one estimation needs a few hundred
+  evaluations.
 
 ---
 
