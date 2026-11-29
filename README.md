@@ -1,4 +1,4 @@
-# Heterogeneous Returns and the Distribution of Wealth - Reproducible REMARK (Tier 2)
+# Heterogeneous Returns and the Distribution of Wealth
 
 **Brief description**: A buffer-stock model with heterogeneous rates of return,
 estimated by simulated method of moments to match the 2004 SCF wealth
@@ -9,10 +9,10 @@ distribution, with an analysis of wealth taxes and capital income taxes.
 **Keywords**: heterogeneous returns, wealth inequality, marginal propensity to
 consume, wealth tax, capital income tax, HARK
 
-**Status**: Reproducible REMARK (Tier 2)
+Paper and code for the first chapter of my dissertation (job market paper).
 
-**Code changes for the REMARK**: three small changes to `Code/` let `reproduce.sh`
-run every specification without hand edits. Defaults are unchanged. Exact
+**Code changes for reproducibility**: three small changes to `Code/` let
+`reproduce.sh` run every specification without hand edits. Defaults are unchanged. Exact
 locations and reasons: [`REMARK_CODE_CHANGES.md`](REMARK_CODE_CHANGES.md).
 
 ---
