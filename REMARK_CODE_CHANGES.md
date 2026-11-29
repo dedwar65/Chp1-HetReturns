@@ -21,7 +21,7 @@ After:
 SpecificationFilename = os.environ.get('CHP1_SPEC', 'PYrrPointNetWorth.yaml')
 ```
 
-**Lines 37–39** (new), optional choice of return distribution, right after the YAML file is loaded.
+**Lines 38–39** (new), optional choice of return distribution, right after the YAML file is loaded.
 ```python
 if os.environ.get('CHP1_DSTN'):
     yaml_params['DstnType'] = os.environ['CHP1_DSTN']
@@ -43,7 +43,7 @@ multi_thread_commands(MyPopulation, ['solve()', 'initialize_sim()', 'simulate()'
 
 ## 3. `Code/taxes_compute.py`
 
-**Lines 44–50** (new), just before `print(f"Using center: ...")`.
+**Lines 45–50** (new), just before `print(f"Using center: ...")`.
 ```python
 _est_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../Results', f"{tag}Results.txt")
 if os.path.exists(_est_path):
