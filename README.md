@@ -11,6 +11,10 @@ consume, wealth tax, capital income tax, HARK
 
 **Status**: Reproducible REMARK (Tier 2)
 
+**Code changes for the REMARK**: three small changes to `Code/` let `reproduce.sh`
+run every specification without hand edits. Defaults are unchanged. Exact
+locations and reasons: [`REMARK_CODE_CHANGES.md`](REMARK_CODE_CHANGES.md).
+
 ---
 
 ## Quick start
